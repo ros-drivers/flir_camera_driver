@@ -3,11 +3,6 @@ ROS Teledyne FLIR camera drivers
 ================================
 
 
-.. toctree::
-   :maxdepth: 2
-   :hidden:
-   :caption: Contents:
-
 .. image:: doc/flir.png
    :target: https://www.flir.com/browse/industrial/machine-vision-cameras/
 
@@ -25,7 +20,7 @@ Spinnaker camera driver
   successfully used for Blackfly, Blackfly S, Chameleon, and Grasshopper
   cameras. It should work with any FLIR camera that supports the
   Spinnaker SDK. See the
-  `spinnaker_camera_driver <spinnaker_camera_driver/doc/index.rst>`__ for
+  `spinnaker_camera_driver <spinnaker_camera_driver/README.rst>`__ for
   more.
 
 |driver_humble| |driver_jazzy| |driver_lyrical| |driver_rolling|
@@ -45,7 +40,7 @@ Spinnaker synchronized camera driver
 | Based on the spinnaker_camera_driver package, this driver is
   specifically designed for cameras that are hardware triggered by an external
   pulse. Images triggered by the same external pulse will have identical ROS header time stamps. See the
-  `spinnaker_synchronized_camera_driver <spinnaker_synchronized_camera_driver/doc/index.rst>`__
+  `spinnaker_synchronized_camera_driver <spinnaker_synchronized_camera_driver/README.rst>`__
   for more.
 
 |sync_humble| |sync_jazzy| |sync_lyrical| |sync_rolling|
